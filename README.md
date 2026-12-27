@@ -14,6 +14,7 @@ Live site: https://cyberpeacekeepingforces.com/
 - `llm.txt` — plain-language summary for humans and machines
 - `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` — site icons
 - `og-image.png` — social/share image
+- `sitemap.xml` — search engine sitemap
 - `CNAME` — GitHub Pages custom domain
 
 ## Deployment

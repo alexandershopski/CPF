@@ -36,6 +36,6 @@ Broader menu: AI & Agent Discovery, Agent Operations, Evaluation/Red Team, Red/B
 
 Out of scope: full CTEM program, 24/7 SOC, remediating every finding, building the AI product, model training, or full autonomous operation. Pricing/scope confirmed after a short discovery call.
 
-Audience: mid-market AI-adopting companies in the Netherlands/Benelux (roughly 100–1,000 staff), starting with professional services and software/SaaS.
+Audience: organizations that use AI in at least one business process or have an active AI initiative; agents may already exist or be the next step. Anyone serious about securing AI in production.
 
 FDSecE overview: https://cyberpeacekeepingforces.com/fdsec.html
