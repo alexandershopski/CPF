@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FDSecE | AI Agent Security in Production</title>
+  <meta name="description" content="FDSecE is a focused practice for AI agent security in production: detection and exposure sprints and agent security deployments, with validation and handover.">
+  <link rel="canonical" href="https://cyberpeacekeepingforces.com/fdsec.html">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <style>
+    :root {
+      --bg: #000000;
+      --text: #e0e0e0;
+      --muted: #8a8a8a;
+      --accent: #ffffff;
+      --font-mono: "DejaVu Sans Mono", "Courier New", Courier, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 16px;
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      color: var(--accent);
+      margin: 1rem 0 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      color: var(--accent);
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      border-bottom: 1px solid #222;
+      padding-bottom: 0.25rem;
+    }
+
+    h3 {
+      font-size: 1rem;
+      color: var(--accent);
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p, li { margin-bottom: 0.8rem; }
+
+    ul, ol { margin: 0 0 1rem 1.2rem; }
+
+    .lede {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .back {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .btn-container {
+      margin: 2rem 0;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--bg);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      font-family: var(--font-mono);
+      padding: 0.65rem 1.25rem;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-size: 13px;
+      transition: all 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    .cta-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #222;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer a { color: var(--muted); }
+
+    @media (max-width: 600px) {
+      body { padding: 1.5rem 1rem; }
+      .footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <p><a class="back" href="/">← Back to home</a></p>
+
+    <h1>FDSecE</h1>
+    <p class="lede">AI agent security in production — not another report.</p>
+
+    <h2>What FDSecE is</h2>
+    <p>FDSecE is a focused practice for companies that need a security outcome working in production. We work embedded: build or configure, deploy safely, validate, document, and hand over. We are not a pentest shop and not an assessment-only shop.</p>
+    <p>The focus is AI assistants and agents that can access tools, data, or systems, and the security work needed to put them into use with appropriate controls. That includes how the agent is scoped, what it can access, how its actions are logged and observed, and how it is tested before and after controls.</p>
+
+    <h2>Who it is for</h2>
+    <ul>
+      <li>Mid-market companies in the Netherlands/Benelux, roughly 100–1,000 staff.</li>
+      <li>Teams that use AI in at least one business process — chat, copilots, integrations, or pilots — or have an active AI initiative.</li>
+      <li>Organizations with agents already in use, or where agents are the next step.</li>
+      <li>Professional services and software/SaaS teams are a natural starting point.</li>
+    </ul>
+
+    <h2>What you get</h2>
+
+    <h3>Detection and Exposure Sprint</h3>
+    <p>2–3 weeks. For teams with detection or visibility gaps, audit or insurance pressure, or a new tool that is not yet useful in practice. We agree the problem and success criteria, plan architecture and least-privilege access, configure or build detections and exposure checks, pilot in a controlled window, validate with positive and negative tests, and hand over a runbook, ownership, and an executive summary.</p>
+    <p>Out of scope: a full CTEM program, 24/7 SOC, or remediating every finding.</p>
+
+    <h3>AI Agent Security Deployment</h3>
+    <p>2–4 weeks. For teams deploying AI assistants or agents that can access tools, data, or systems. We threat-model the use case and the agent, apply least-privilege tool and data access and short-lived credentials where possible, add logging and observability, evaluate prompt injection, data leakage, and over-permissioned behavior before and after controls, then roll out with a runbook.</p>
+    <p>Out of scope: building the AI product, model training, or full autonomous operation.</p>
+
+    <p>The broader menu also includes AI &amp; Agent Discovery, Agent Operations, Evaluation/Red Team, a Red/Blue Agent Exercise, Agent Incident Support, and Agent Governance/Evidence.</p>
+
+    <h2>How an engagement works</h2>
+    <ol>
+      <li>Discovery and a written problem statement with agreed success criteria.</li>
+      <li>Scope, architecture, and access plan with least privilege.</li>
+      <li>Build or configure the detections, checks, or agent controls.</li>
+      <li>A controlled pilot or non-production window where possible.</li>
+      <li>Validation with positive and negative tests and before/after evidence.</li>
+      <li>Handover: runbook, ownership, and an executive summary.</li>
+    </ol>
+    <p>Human approval remains part of the process. The work is not fully autonomous.</p>
+
+    <h2>Out of scope</h2>
+    <p>A full CTEM program, 24/7 SOC, remediating every finding, building the AI product, model training, or full autonomous operation.</p>
+
+    <h2>Pricing</h2>
+    <p>Scope and pricing are confirmed after a short discovery call. No prices are published here.</p>
+
+    <h2>Book a call</h2>
+    <p>If you are evaluating AI agents or want to close a detection or exposure gap, book a short call to describe the situation and success criteria.</p>
+    <div class="btn-container">
+      <a href="https://cal.com/alexshopski/30min" class="cta-btn" target="_blank" rel="noopener noreferrer">[ Book an FDSecE Call ]</a>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; Cyber Peacekeeping Forces. All rights reserved.</p>
+      <p>
+        <a href="/">Home</a> ·
+        <a href="/privacy.html">Privacy</a> ·
+        <a href="/terms.html">Terms</a> ·
+        <a href="/llm.txt">llm.txt</a>
+      </p>
+    </footer>
+  </div>
+
+</body>
+</html>

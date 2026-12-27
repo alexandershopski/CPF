@@ -6,16 +6,36 @@
 
 - Threat-Informed Defense & Intelligence: Designing intelligence-driven defense frameworks, adversary emulation alignment, and global threat profiling.
 - Regulatory Compliance & Governance: Audit readiness, gap assessments, and implementation for ISO 27001, EU DORA (Digital Operational Resilience Act), and NIS2 Directive.
-- Incident Response & Operations: Global CSIRT playbook development, incident response plan design, and runbook alignment across enterprise operating entities.
+- Incident Response & Operations: CSIRT playbook development, incident response plan design, and runbook alignment across enterprise operating entities.
 - Executive & vCISO Advisory: Strategic security posture management, risk assessment, and technical leadership for enterprise organizations.
 
 ## Principal Consultant
 
 - Lead: Aleksandar Shopski
 - Specialization: Senior Cybersecurity Consultant & Threat Intelligence Manager
-- Focus: Enterprise threat management, incident response governance, and regulatory resilience.
+- Focus: Enterprise threat management, incident response governance, and regulatory resilience
 
 ## Contact & Booking
 
 - Primary Domain: https://cyberpeacekeepingforces.com
-- Advisory Bookings: Embedded Cal.com scheduling via main terminal interface.
+- Advisory Bookings: https://cal.com/alexshopski/30min
+- Privacy: https://cyberpeacekeepingforces.com/privacy.html
+- Terms: https://cyberpeacekeepingforces.com/terms.html
+- Security reports: use GitHub private vulnerability reporting.
+
+## FDSecE — AI Agent Security in Production
+
+FDSecE is a focused practice for EU companies that need a security outcome working in production, not a report. Work is embedded: build or configure, deploy safely, validate, document, and hand over. It is not a pentest shop or an assessment-only shop.
+
+Entry offers:
+
+- Detection and Exposure Sprint (2–3 weeks): detection/visibility gaps, audit or insurance pressure, or a new tool not yet useful in practice. Includes problem statement, success criteria, architecture/least-privilege plan, detection/exposure configuration, controlled pilot, positive/negative validation, and handover (runbook, ownership, executive summary).
+- AI Agent Security Deployment (2–4 weeks): for AI assistants/agents with tool, data, or system access. Includes threat modeling, least-privilege access, short-lived credentials where possible, logging/observability, evaluation for prompt injection/data leakage/over-permissioning, rollout, and runbook.
+
+Broader menu: AI & Agent Discovery, Agent Operations, Evaluation/Red Team, Red/Blue Agent Exercise, Agent Incident Support, Agent Governance/Evidence.
+
+Out of scope: full CTEM program, 24/7 SOC, remediating every finding, building the AI product, model training, or full autonomous operation. Pricing/scope confirmed after a short discovery call.
+
+Audience: mid-market AI-adopting companies in the Netherlands/Benelux (roughly 100–1,000 staff), starting with professional services and software/SaaS.
+
+FDSecE overview: https://cyberpeacekeepingforces.com/fdsec.html
