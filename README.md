@@ -13,6 +13,7 @@ Live site: https://cyberpeacekeepingforces.com/
 - `SECURITY.md` — how to report a vulnerability
 - `llm.txt` — plain-language summary for humans and machines
 - `favicon.ico`, `favicon.svg`, `apple-touch-icon.png` — site icons
+- `logo.png` — white website logo (transparent background)
 - `og-image.png` — social/share image
 - `sitemap.xml` — search engine sitemap
 - `CNAME` — GitHub Pages custom domain
